@@ -1,0 +1,4 @@
+interface:
+  display_name: "腾讯会议录制与讲座笔记"
+  short_description: "获取授权录制，核对共享画面，转写中文并整理带时间戳和提示词的讲座笔记"
+  default_prompt: "请用 $tencent-meeting-notes 处理这份授权录制，保留共享屏幕 MP4，生成中文逐字稿、字幕和标注课件提示词的 Markdown 笔记。"

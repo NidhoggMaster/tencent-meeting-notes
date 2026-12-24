@@ -1,0 +1,17 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.env
+.env.*
+.venv/
+work/
+outputs/
+hf-cache/
+*.mp4
+*.m4a
+*.mp3
+*.mka
+*.wav
+*.srt
+transcript.*
+segments.json
